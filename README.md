@@ -319,24 +319,26 @@ Potential improvements for future versions include:
 
 ---
 
-## 👩‍💻 Development Team
+## Project Owners & Developers
 
-**SportsPoint** was developed as a Mobile Application Development course project at NUML University.
+SportsPoint is jointly owned and developed by:
 
-| Team Member | Roll Number |
-| ----------- | ----------- |
-| Sana Aslam  | 362         |
-| Zoha Malik  | 363         |
+| Co-Owner | Role |
+|---|---|
+| Zoha Malik | Co-Owner & Developer |
+| Sana Aslam | Co-Owner & Developer |
 
-**Course:** Mobile Application Development
+Both contributors collaborated on the planning, design, development, and implementation of SportsPoint.
+
+**Course:** Mobile Application Development  
 **University:** National University of Modern Languages (NUML)
 
 ---
 
-## 📄 License
+## License
 
 This project was developed for academic and learning purposes. All rights reserved by the project contributors unless otherwise specified.
 
 ---
 
-\<p align="center">   \<strong>SportsPoint – Book Your Court. Play Your Game. 🎾\</strong>   \<br>   Built with Flutter & Firebase \</p>
+SportsPoint – Book Your Court. Play Your Game. 🎾Built with Flutter & Firebase
