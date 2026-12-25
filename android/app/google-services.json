@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "928577257862",
+    "project_id": "sportspoint-9557e",
+    "storage_bucket": "sportspoint-9557e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:928577257862:android:75dc91464fb6740dc36c07",
+        "android_client_info": {
+          "package_name": "com.sportspoint.sportspoint"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyABndE1oaqRWCxFuxhdQoLcGnN3EI4J5y8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
